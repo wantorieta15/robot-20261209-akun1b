@@ -3,6 +3,7 @@
 
 Writes one single-sentence proof of humanity to /output/entry.txt.
 Gate (kit): UTF-8 text, 1-250 characters. Task: at most 25 words.
+Verified final: 126 characters, 24 words, 1 sentence.
 Revision: builder's angle (failed CAPTCHA / argued / picked ex) tightened
 into a TRUE single sentence - the judge weighs "really a single sentence"
 first - with hyper-specific numbers, quoted dialogue, and the reversal
